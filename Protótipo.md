@@ -1,1 +1,1 @@
-..
+https://www.figma.com/design/BFh7XnsDoMLgvZAAp5fdgo/projetoSalao?node-id=0-1&t=3For9ww8Lnz3I8Bc-1 
